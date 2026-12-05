@@ -1,0 +1,9 @@
+file,page,split,expected,variant
+hdc_01_focused.png,hdc_01,camera,sharp,focused
+hdc_01_defocused.png,hdc_01,camera,blurred,defocused
+hdc_03_focused.png,hdc_03,camera,sharp,focused
+hdc_03_defocused.png,hdc_03,camera,blurred,defocused
+hdc_07_focused.png,hdc_07,camera,sharp,focused
+hdc_07_defocused.png,hdc_07,camera,blurred,defocused
+hdc_13_focused.png,hdc_13,camera,sharp,focused
+hdc_13_defocused.png,hdc_13,camera,blurred,defocused
